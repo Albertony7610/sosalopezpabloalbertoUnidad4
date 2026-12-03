@@ -1,0 +1,10 @@
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuración local
+.env
+
+# Archivos privados
+/config/*.bak
